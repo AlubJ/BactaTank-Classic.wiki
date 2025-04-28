@@ -77,6 +77,6 @@ Installing the Blender Add-on is required if you want to edit meshes within a mo
 > The `*_LR_PC.GHG` equivalent have been left out of the table, however they are not loadable/editable either.
 
 ### Next
-- [Program Overview](overview/program-overview.md)
-- [Editing](editing/index.md)
-- [Tutorials](tutorials/index.md)
+- [Program Overview](overview/Program Overview)
+- [Editing](editing/Editing)
+- [Tutorials](tutorials/Creating A Character)
