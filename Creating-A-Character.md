@@ -119,7 +119,7 @@ Open your character's `*.TXT` file in any text editing app (I'll be using notepa
 
 ![image](https://github.com/user-attachments/assets/b32463a1-d658-44df-8b9a-fe123568cca7)
 
-### Tag overview
+### Tag Overview
 This will go over a few important tags in the character's text file.
 - `icon="icon_*"` - Used to decide what icon the character will have in the roster. Icon files can be found in `~/STUFF/ICONS`.
 - `name_id=*` - Used to determine what name is displayed for the character in-game. Name IDs can be found in `~/STUFF/TEXT/<LANG>.txt`, with `<LANG>` being the language name you want to edit.
