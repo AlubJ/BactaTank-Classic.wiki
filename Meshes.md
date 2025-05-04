@@ -56,6 +56,9 @@ To replace a mesh in BactaTank Classic, click ![Triple Dot Button](https://i.img
 ## Mesh Swapping
 It is possible to swap meshes from one model to another. This will transfer all data of a mesh from one model to another. As some models have a different number of bones, the linked bones may default to zero and you will need to manually set them.
 
+> [!WARNING]
+> Swapping a mesh that has dynamic buffers may produce erroneous results when vertex counts and pose counts don't match up.
+
 ## Bone Links
 Each possible bone link, for a maximum of eight (technically seven due to issues), is editable, this is only here for correcting mistakes made when swapping meshes.
 
