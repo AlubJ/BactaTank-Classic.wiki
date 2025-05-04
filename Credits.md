@@ -13,6 +13,9 @@ BactaTank Classic could not have been made with these amazing people! I wish I c
 ## Logo Creation Help
 - [**Cheatster9000x**](https://gamebanana.com/members/1609018)
 
+## Software Title Suggestion
+- [**SirYodaJedi**](https://github.com/SirYodaJedi)
+
 ## Testing Help
 - [**Alex (Venomander)**](https://gamebanana.com/members/2190525)
 - [**Austin**](https://gamebanana.com/members/2178719)
