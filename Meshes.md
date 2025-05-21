@@ -14,6 +14,8 @@ Mesh editing allows for a lot of freedom when creating custom characters. You ar
 ## Exporting a Mesh
 You can export a mesh by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) and then clicking `Export Mesh` and export it to a desired location. You can also use `Ctrl+E`.
 
+When you export a mesh, it will save the path it is exported to for quick reloading, use `Alt+E` or ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png)` >> Reload Mesh`.
+
 ## Exporting an Armature
 When editing skinned meshes, you will need to export the armature of the model which is then imported into Blender. To do this use `Model >> Export Armature` or do `Ctrl+Shift+A` and export the `*.barm` out.
 
@@ -49,6 +51,8 @@ To export a mesh from Blender to be imported into BactaTank Classic, use `File >
 
 ## Replacing a Mesh
 To replace a mesh in BactaTank Classic, click ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) and then click `Replace Mesh` or use `Ctrl+R` and select the new mesh file. If all goes well your new mesh should be there! Any skinning data and shape key data exported from Blender should be present in the mesh now. You can also drop the `*.bmesh` file onto the program to replace.
+
+When you replace a mesh, it will save the path it is exported to for quick reloading, use `Alt+E` or ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png)` >> Reload Mesh`.
 
 > [!NOTE]
 > `Rebuild Dynamic Buffers` needs to be enabled in the preferences to import the new shape keys.
