@@ -75,7 +75,7 @@ Click on one of the textures and find the one you want to edit. Clicking on a te
 
 ![image](https://github.com/user-attachments/assets/ff037065-1431-4522-976e-79df9816b893)
 
-Export the texture using `CTRL+E` or by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) in the upper-right hand corner and clicking `Export Texture`. Save the texture in any place you'll remember later. Refer to [Editing Textures](../../editing/textures.md) for opening and exporting textures.
+Export the texture using `CTRL+E` or by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) in the upper-right hand corner and clicking `Export Texture`. Save the texture in any place you'll remember later. Refer to [Editing Textures](https://github.com/AlubJ/BactaTank-Classic/wiki/Textures) for opening and exporting textures.
 
 ![image](https://github.com/user-attachments/assets/dc3fcf59-b58d-422c-857f-a19acf50c41e)
 
@@ -101,7 +101,7 @@ Click on one of the meshes and find the one you want to edit. Clicking on a mesh
 ![image](https://github.com/user-attachments/assets/0d1c332b-cb83-44c1-8247-e43a0776c26f)
 
 Export the mesh using `CTRL+E` or by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) in the upper-right hand corner and clicking `Export Mesh`. Save the mesh in any place you'll remember later. 
-Refer to [Editing Textures](../../editing/textures.md) for opening and exporting meshes.
+Refer to [Editing Meshes](https://github.com/AlubJ/BactaTank-Classic/wiki/Meshes) for opening and exporting meshes.
 
 Once the mesh file is saved, you can reimport it using `CTRL+R` or by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) in the upper-right hand corner and clicking `Replace Mesh`. Then select the new mesh file. You should see the new mesh in place of the old one.
 
