@@ -51,6 +51,10 @@ You can modify the colours of certain things that are shown in the viewer panel.
 ### Randomise UV Map Colours
 Enabling this will enable the colours used for each mesh to be randomised in the UV viewer. This is useful to differenciate each mesh shown in the UV viewer.
 
+## Paths
+### Image Editor
+You can set the external image editor to use for textures.
+
 ## Themes
 BactaTank Classic comes with a bunch of default themes. Have a play around.
 
