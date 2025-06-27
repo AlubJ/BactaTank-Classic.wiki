@@ -1,5 +1,5 @@
 # Creating a Custom Character
-After [installing BactaTank Classic](../../index.md#installation), the obvious next step is to create a character.
+After [installing BactaTank Classic](https://github.com/AlubJ/BactaTank-Classic/wiki#installation), the obvious next step is to create a character.
 
 > [!NOTE]
 > Character editing and creation varies in difficulty, depending on your goal. This tutorial will cover the most basic of character creation, more complex characters may require looking into some of the other docs, unless already given a tutorial.
@@ -23,7 +23,7 @@ This table outlines which games are compatible with BactaTank Classic. It includ
 | The Chronicles of Narnia: Prince Caspian    |      ⚠️       |      ❌       |
 
 > [!WARNING]
-> Transformers and Narinia models can be loaded for viewing, however this functionality is extremely experimental and can result in crashing. These are only supported for viewing. (Transformers model versions need to be enabled for loading in the preferences).
+> Transformers and Narnia models can be loaded for viewing, however this functionality is extremely experimental and can result in crashing. These are only supported for viewing. (Transformers model versions need to be enabled for loading in the preferences).
 
 ## Setting Up The Character Folder
 
@@ -75,7 +75,7 @@ Click on one of the textures and find the one you want to edit. Clicking on a te
 
 ![image](https://github.com/user-attachments/assets/ff037065-1431-4522-976e-79df9816b893)
 
-Export the texture using `CTRL+E` or by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) in the upper-right hand corner and clicking `Export Texture`. Save the texture in any place you'll remember later. Refer to [Editing Textures](../../editing/textures.md) for opening and exporting textures.
+Export the texture using `CTRL+E` or by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) in the upper-right hand corner and clicking `Export Texture`. Save the texture in any place you'll remember later. Refer to [Editing Textures](https://github.com/AlubJ/BactaTank-Classic/wiki/Textures) for opening and exporting textures.
 
 ![image](https://github.com/user-attachments/assets/dc3fcf59-b58d-422c-857f-a19acf50c41e)
 
@@ -101,7 +101,7 @@ Click on one of the meshes and find the one you want to edit. Clicking on a mesh
 ![image](https://github.com/user-attachments/assets/0d1c332b-cb83-44c1-8247-e43a0776c26f)
 
 Export the mesh using `CTRL+E` or by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) in the upper-right hand corner and clicking `Export Mesh`. Save the mesh in any place you'll remember later. 
-Refer to [Editing Textures](../../editing/textures.md) for opening and exporting meshes.
+Refer to [Editing Meshes](https://github.com/AlubJ/BactaTank-Classic/wiki/Meshes) for opening and exporting meshes.
 
 Once the mesh file is saved, you can reimport it using `CTRL+R` or by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) in the upper-right hand corner and clicking `Replace Mesh`. Then select the new mesh file. You should see the new mesh in place of the old one.
 
@@ -119,7 +119,7 @@ Open your character's `*.TXT` file in any text editing app (I'll be using notepa
 
 ![image](https://github.com/user-attachments/assets/b32463a1-d658-44df-8b9a-fe123568cca7)
 
-### Tag overview
+### Tag Overview
 This will go over a few important tags in the character's text file.
 - `icon="icon_*"` - Used to decide what icon the character will have in the roster. Icon files can be found in `~/STUFF/ICONS`.
 - `name_id=*` - Used to determine what name is displayed for the character in-game. Name IDs can be found in `~/STUFF/TEXT/<LANG>.txt`, with `<LANG>` being the language name you want to edit.

@@ -7,6 +7,11 @@ Textures are an essential part of 3D rendering. These allow you to apply images 
 ## Exporting a Texture
 You can export a texture by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) and then clicking `Export Texture` and export it to a desired location. You can now edit this texture in your editor of choice. You can also use `Ctrl+E`.
 
+When you export a texture, it will save the path it is exported to for quick reloading, use `Alt+E` or ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png)` >> Reload Texture`.
+
+## Editing in an External Editor
+A lot of the time, you want to edit the existing texture on a character, you can easily open a texture in an external image editor by using ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png)` >> Open in External Editor` or `Alt+E`. Just save the texture and reload it in BactaTank Classic!
+
 ## Saving a Texture From an Image Editor
 When saving a texture from an image editor, the settings need to be set correctly.
 
@@ -45,6 +50,8 @@ To save as a DirectDraw Surface (`*.DDS`) in GIMP, `File >> Export As...` and re
 
 ## Replacing a Texture
 You can replace a texture by clicking ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png) and then clicking `Replace Texture` and select the texture you want to use. You can also use `Ctrl+R` or drop the texture file onto the program.
+
+When you replace a texture, it will save the path it is replaced from for quick reloading, use `Alt+E` or ![Triple Dot Button](https://i.imgur.com/xhwAmwR.png)` >> Reload Texture`.
 
 ## Normal Maps
 Normal maps are used in-game to add extra detail to the meshes. The games swizzle the texture information around so typical normal maps won't work properly. You will need to swizzle the channels around to get the in-game corrected normal maps. To do this you can use GIMP or Photoshop to swap the original normal map `RGBA` to the in-game one `AGBR`. 
