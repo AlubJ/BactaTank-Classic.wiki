@@ -39,7 +39,7 @@ To save as a DirectDraw Surface (`*.DDS`) in Photoshop, `File >> Save As...` and
 ### GIMP
 To save as a DirectDraw Surface (`*.DDS`) in GIMP, `File >> Export As...` and replace the file extension with `.dds`. Then save the texture with the following settings:
 - `Compression` - Different compression methods for DirectDraw Surface files include `BC1/DXT1`, `BC2/DXT3`, and `BC3/DXT5`.
-  - `BC1/DXT1` - One bit of transparency, either fully transparent or fully opaque, useful for textures with no transparency, such as the main model texture. Opaque texels are always fully black.
+  - `BC1/DXT1` - One bit of transparency, either fully transparent or fully opaque, useful for textures with no transparency, such as the main model texture. Transparent texels are always fully black.
   - `BC2/DXT3` - Four bits of transparency, not used in any default models. You may come across this if dealing with textures from Lego Star Wars I+II, but it should otherwise be avoided due to being the same size as the much higher-quality DXT5.
   - `BC3/DXT5` - Eight bits of transparency, this is useful for any textures that require transparency, such as face textures.
 - `Save type` - Determines what part or how the texture is saved. Save types to know about are:
@@ -74,7 +74,7 @@ Textures must be a power of two, this is due to a limitation in render technolog
 The games also have a limit on how big a texture can be. `4096x4096` is the hard limit in both BactaTank Classic and the games. It is recommended you don't use a texture this large unless you need to, since this will impact loading times. You will realistically only need a texture as big as `1024x1024`.
 
 ### Cubemap Textures
-Cubemaps are a special case in the `*_PC.GHG` model files. A single cubemap counts as 6 individual textures, as each face of a cubemap count as their own texture. At the moment, you cannot replace a none-cubemap texture with a cubemap. You can replace a cubemap texture with a new one though.
+Cubemaps are a special case in the `*_PC.GHG` model files. A single cubemap counts as 6 individual textures, as each face of a cubemap count as their own texture. At the moment, you cannot replace a non-cubemap texture with a cubemap. You can replace a cubemap texture with a new one though.
 
 ## Example Textures
 Here are some examples of textures. Normal maps should always be exported with `DXT5`/`BC3` because the red and alpha channel are swapped around, and the extra bits for the alpha channel produce higher quality normal maps.
