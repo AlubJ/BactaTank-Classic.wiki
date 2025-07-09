@@ -45,3 +45,10 @@ BactaTank Classic could not have been made with these amazing people! I wish I c
 - [**Cheatster9000x**](https://gamebanana.com/members/1609018) - Proofreading
 - [**PollyThePancake**](https://github.com/PollyThePancake) - Proofreading
 - [**SirYodaJedi**](https://github.com/SirYodaJedi) - Proofreading and other help
+
+## Vendors
+- [**ImGui_GM (Nommin)**](https://github.com/nommiin/ImGui_GM) - Graphical user interfacing.
+- [**Struct n' Array Parser (Juju Adams)**](https://github.com/JujuAdams/SNAP) - Config file saving and loading.
+- [**File Dropper (DragoniteSpam)**](https://dragonite.itch.io/dropper) - File drop detection.
+- [**Catspeak (Katsaii)**](https://github.com/katsaii/catspeak-lang) - Currently unused scripting API.
+- [**Window Commands (YellowAfterLife)**](https://yellowafterlife.itch.io/gamemaker-window-commands) - Window command hooking.
